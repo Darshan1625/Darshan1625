@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi there 👋, I'm Darshan!
 
-<!--
-**Darshan1625/Darshan1625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+- 🔭 Currently working on Community-Based EV Charger Sharing Platform
+- 🌱 Learning Java, Data Structures & Algorithms, and Full-Stack Development
+- 💻 Interested in Software Engineering, AI, and Generative AI
+- 👯 Looking to collaborate on beginner-friendly open-source projects
+- 🤔 Exploring problem-solving and building real-world applications
+- 💬 Ask me about Java, Unix, Git, and Programming
+- 🎯 Goal: Become a Software Engineer at Google
+- ⚡ Fun fact: Believe in consistency, discipline, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Languages and Tools
+
+- Java
+- C
+- Python
+- HTML & CSS
+- JavaScript
+- MySQL
+- Git & GitHub
+- Linux / Ubuntu
+
+📊 GitHub Journey
+
+Always learning. Always building. Always improving.
+
+🤝 Connect With Me
+
+- GitHub: "@Darshan1625" (https://github.com/Darshan1625)
+
+⭐ *"Consistency turns small efforts into big achievements."
