@@ -8,7 +8,7 @@ Hi there 👋, I'm Darshan!
 - 👯 Looking to collaborate on beginner-friendly open-source projects
 - 🤔 Exploring problem-solving and building real-world applications
 - 💬 Ask me about Java, Unix, Git, and Programming
-- 🎯 Goal: Become a Software Engineer at Google
+- 🎯 Goal: Become a Software Engineer 
 - ⚡ Fun fact: Believe in consistency, discipline, and continuous learning.
 
 🛠️ Languages and Tools
